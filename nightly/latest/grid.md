@@ -1,6 +1,6 @@
 # Matchup grid
 
-10120 games (0 broken), 4.40s avg/game
+10120 games (0 broken), 4.44s avg/game
 
 ## Ranking
 
